@@ -1,0 +1,10 @@
+Student code: SV001
+Student name: Nguyen Van Teo
+Date of birth: 21-jan-2002
+Learning point: 10.0
+#
+Student code: SV002
+Student name: Nguyen Van Ti
+Date of birth: 21-jan-2002
+Learning point: 10.0
+#
